@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/digby-ext-logs
+ *	@Filename: sql/settings.mjs
+ *	@Date: 2026-10-31T21:59:00-07:00 (1793509140)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-12-20T15:08:58-08:00 (1797808138)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Settings schema for @cldmv/digby-ext-logs. The canonical declaration of every
  * user-controllable + cross-extension-readable setting this extension
  * exposes. Read by the slothlet leaves at src/api/logs/settings/*.mjs
